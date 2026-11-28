@@ -114,7 +114,7 @@ I also made the skybox.
 |![Ultima Moon](/img/Ultima_Moon.gif)|
 |-|
 
-I also had a big hand in storyboarding the Providence introduction
+I also had a big hand in storyboarding the Echo of Providence introduction.
 
 |![Ultima Providence Cutscene](/img/Ultima_Providence_Cutscene.gif)|
 |-|
