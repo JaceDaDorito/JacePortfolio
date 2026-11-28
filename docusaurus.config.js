@@ -14,7 +14,7 @@ const projectName = "JacePortfolio";
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Jason Torres\'s Portfolio',
-  tagline: "Seasoned Level Designer & VFX artist",
+  tagline: "Seasoned Level Designer & Technical Artist",
   favicon: 'img/favicon2.png',
   url: `https://${organizationName}.github.io`,
   baseUrl: `/${projectName}/`,
