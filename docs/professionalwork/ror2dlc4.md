@@ -6,7 +6,7 @@ sidebar_position: 1
 
 |Studio|Role|Engine|Dates|
 |----|----|----|----|
-| Dream Toaster LLC |Level Designer & Technical Artist| Unity 3D | 2026 |
+| Dream Toaster LLC |Technical Designer, Level Designer, & Technical Artist| Unity 3D | 2026 |
 
 ## Project Summary
 Hallowed Concepts is Risk of Rain 2's fourth expansion exploring N'kuhana's influence on Petrichor V.
@@ -20,20 +20,22 @@ Hallowed Concepts is Risk of Rain 2's fourth expansion exploring N'kuhana's infl
 - Create new Levels for the Trials of N'kuhana (Trial of the Conduit & trial intermisson zone).
 - Create visual effects for each of the trials.
 - Create UX elements for the trials' objectives & "Reckoning" timer.
-- Prototype an arena for the Echo of Providence fight.  
-- Create visual effects & skybox for the Echo of Providence arena.
-- Storyboard an initial draft of the Echo of Providence cutscene.
 - Create monster pools using DLC4 content for existing stages.
 - Make monster pools for the new DLC4 maps.
 - Bug fixes for new levels and trials.
+- Prototype an arena for the Echo of Providence fight.  
+- Create visual effects & skybox for the Echo of Providence arena.
+- Storyboard an initial draft of the Echo of Providence cutscene.
 
 ## My Role As A Developer
 
-After Alloyed Collective's release, I was contracted again by Dream Toaster to work on level design for the next expansion. Unlike DLC3, I wasn't relegated to being a flex developer working on multiple parts of the expansion. I was tasked with designing one of the flagship features of Hallowed Concepts: the Trials of N'kuhana.
+After Alloyed Collective's release, I was contracted again by Dream Toaster to work on technical design for the next expansion. Unlike DLC3, I wasn't relegated to being a flex developer working on multiple parts of the expansion. I was tasked with designing one of the flagship features of Hallowed Concepts: the Trials of N'kuhana.
 
 ### Trials
 
-There were nine trials total that fit into one of three categories: Predation, Mortality, and Survival. I designed and programmed more than half of the trials with them being:
+A Trial of N'kuhana is a form of side content where players are stripped of their items and perform a task. The goal can range from completing an obstacle course to killing several Umbral Commandos. Each trial drops ethereal items so players can power up during the trial. Ethereal items are items that get removed from player inventories after leaving the level. All ethereal items collected during the trial are pooled in the selection of rewards so players can keep one of the items they gathered. Trials also reward the N'tormat and a Page; these are just unique items integral to the expansion's progression.
+
+There are nine trials total that fit into one of three categories: Predation, Mortality, and Survival. I designed and programmed more than half of the trials with them being:
 
 - Trial of the Scavenger's Dream
 - Trial of Infernal Greed
@@ -41,10 +43,21 @@ There were nine trials total that fit into one of three categories: Predation, M
 - Trial of the Lesser Echoes
 - Trial of the Abyss
 
-I was also responsible for balance changes, visual elements, and bug fixes for all the trials- including the ones I didn't design directly. For Trial of the Conduit specifically, I was also tasked with putting together the initial level blockout of the race.
+#### Trial of the Scavenger's Dream
 
-|![Conduit Trial](/img/TrialLevel_Conduit.gif)|
-|-|
+Trial of the Scavenger's Dream is a Winnowing of Predation trial where players are required to open chests around the map. The trial spawns Mimics alongside the chests to keep players on their toes.
+
+Since the main game loop is centered around routing and kiting enemies, the trial supplies a spread of movement and crowd control items to help find chests and suppress Mimics. This is also to disincentivize combat and push players to spend more time finding chests.
+
+I originally had the trial spawn way more chests and require more chests to be openned. This eventually shifted towards the 3-4 chest clusters scattered around the map, similar in function to the Void Seeds in Survivors of the Void. The purpose of the clusters were to maintain the image of a lot of chests in one area while also having some negative space to make navigation more necessary.
+
+Beyond the chest clusters, I wanted the trial to have more nuance to player routing beyond just finding packs of chests. Thats when I introduced the Rusted Keys and Lockboxes. The boxes are now present on eight out of nine trials, but they were initially introduced with this trial.
+
+#### Trial of Infernal Greed
+
+Trial of Infernal Greed is a trial under Winnowing of Predation where players are required to make a certain amount of money. 
+
+#### Trial Systems
 
 The trials were a fairly unique addition to the game. They posed a lot of questions on how they would interface with already existing systems:
 
@@ -89,13 +102,15 @@ The last bit of visual conveyance I made was the Reckoning Timer. The Reckoning 
 |![Trial_Objective_timer](/img/Trial_Objective_Timer.gif)|![Trial Portal](/img/Trial_Objective_Portal.gif)|
 |-|-|
 
+I was also responsible for balance changes, visual elements, and bug fixes for all the trials- including the ones I didn't design directly. 
+
 ## Miscellaneous Work
 
 Like Alloyed Collective, I was responsible for designing the monster pools for the new maps. I also had a hand in a lot of the map related bug fixes across the board. My time outside the trials was very minimal, but there was one more major content piece I had the honor of being a part of.
 
 ## Echo of Providence
 
-I never would have thought that I would have a major part in a boss like this. Despite entering this series with RoR2 in early access, I went back to play the original RoR out of curiousity. I always loved Providence as a character: his lore, relationships with Mithrix, and presence. I loved him even more with the release of Risk of Rain Returns and the game's new introduction cutscene. I was really passionate about bringing that love forth and presenting a memorable experience.
+I never would have thought that I would have a major part in a boss like this. Despite entering this series with RoR2 in early access, I went back to play the original RoR. I always loved Providence as a character: his lore, presence, and relationships with Mithrix. I loved him even more with the release of Risk of Rain Returns and the game's new introduction cutscene. It was my greatest hope that we were able to present a memorable experience for people that knew Providence.
 
 To start off, I made the arena prototype for Echo of Providence labelled as ``testotherbrother`` internally. This prototype was shipped with the public build of the game and can be accessed via cheats. Here is a fun recreation by spawning the boss on said prototype.
 
@@ -114,4 +129,4 @@ I also wanted Providence to be looking at the moon, so with some help, I pitched
 |![Ultima Providence Cutscene](/img/Ultima_Providence_Cutscene.gif)|
 |-|
 
-This was definitely the crown of what I did for this fight and I am so happy that it resonated with so many people.
+This was the crown of what I did for this fight and I am happy that it resonated with so many people.
