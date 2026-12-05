@@ -45,17 +45,49 @@ There are nine trials total that fit into one of three categories: Predation, Mo
 
 #### Trial of the Scavenger's Dream
 
-Trial of the Scavenger's Dream is a Winnowing of Predation trial where players are required to open chests around the map. The trial spawns Mimics alongside the chests to keep players on their toes.
+Trial of the Scavenger's Dream is a Winnowing of Predation trial where players are required to open chests around the map. The trial spawns Mimics alongside the chests to keep players on their toes. The main game loop of the trial is centered around scouting for chests efficiently and avoiding enemies.
 
-Since the main game loop is centered around routing and kiting enemies, the trial supplies a spread of movement and crowd control items to help find chests and suppress Mimics. This is also to disincentivize combat and push players to spend more time finding chests.
+The trial supplies a spread of movement (Paul's Goat Hoof and Energy Drinks) and crowd control items (Squid Polyp, Stun Grenade, and Bundle of Fireworks) to help find chests and suppress Mimics. This is also to disincentivize combat and push players to spend more time finding chests.
 
-I originally had the trial spawn way more chests and require more chests to be openned. This eventually shifted towards the 3-4 chest clusters scattered around the map, similar in function to the Void Seeds in Survivors of the Void. The purpose of the clusters were to maintain the image of a lot of chests in one area while also having some negative space to make navigation more necessary.
+I originally had the trial spawn a more even distribution of chests. This eventually shifted towards the 3-4 chest clusters scattered around the map; this shares tech with the Void Seeds in Survivors of the Void. The purpose of the clusters were to maintain the image of a lot of chests in one area while also having some negative space to make navigation more necessary.
 
-Beyond the chest clusters, I wanted the trial to have more nuance to player routing beyond just finding packs of chests. Thats when I introduced the Rusted Keys and Lockboxes. The boxes are now present on eight out of nine trials, but they were initially introduced with this trial.
+Beyond the chest clusters, I wanted the trial to have more nuanced player routing. Thats when I introduced the Rusted Keys and Lockboxes. The intent is to have a secondary objective where players have the possibility of getting a Legendary Item. I wanted players to greed for more loot in exchange for more time spent. The boxes are now present on eight out of nine trials, but they were initially introduced with this trial. 
+
+|![Trial Chest](/img/Trial_Chest.gif)|
+|-|
 
 #### Trial of Infernal Greed
 
-Trial of Infernal Greed is a trial under Winnowing of Predation where players are required to make a certain amount of money. 
+Trial of Infernal Greed is another Winnowing of Predation trial that tasks players with making gold. The trial spawns Barrels, Shrines of Blood, and Shrines of Combat to give players a variety of options to make gold. The trial also spawns players with Totems of Avarice: an item that freezes enemies into statues of gold with high potency attacks. Most of the gold players make is sourced from enemy kills, so players are given items to clear enemies quickly.
+
+This trial largely spawns damage items such as Focus Crystals, Ukeleles, and Sticky Bombs. A key damage item that spawns in somewhat static positions are the AtG Missiles. This item is special because having two will guarantee a Totem of Avarice trigger with every missile, rewarding knowledge on how these two items interact with each other. The trial also offers economy items like Ghor's Tomes and Rolls of Pennies. An optional economy item that players can pick up is the Brittle Crown that spawns next to the starting area. The Brittle Crown is an item that rewards gold when dealing damage, but voids gold when taking damage. This item gives confident players another avenue to make gold faster.
+
+|![Trial Gold](/img/Trial_Gold.gif)|
+|-|
+
+This is the only trial in the expansion that omits the Rusted Lockboxes. Instead, there is a garunteed legendary chest near the center of the map. The trial tracks held gold in player inventories, so the intent is to sacrifice a large portion of trial progress to get a legendary item.
+
+|![Trial Legendary Chest](/img/Trial_LegendaryChest.png)|
+|-|
+
+#### Trial of the Conduit
+
+Trial of the Conduit is a Winnowing of Mortality trial where players are tasked with getting to the end of an obstacle course. Players will need to master their usage of the Ziprails crossing across the course to reach the goal.
+
+When blocking out this course, it was important that the Ziprails had a clear direction they were pointing in. This meant ensuring three things:
+
+1. If there is a fork along a Ziprail, optional paths should run parallel to each other. This is so there aren't any unexpected sharp turns players have to make when hopping from one rail to another. This is also to establish a clear branching visual that players can parse.
+
+|![Trial Conduit 1](/img/Trial_ConduitRail1.png)|
+|-|
+
+2. If Ziprails crossed over each other, there should be a reasonable height difference or obstruction between them. This is mostly to keep visual clarity, the path in front of players should be front and center.
+
+//continue here
+
+Like the other Mortality trials, most of the items are catered towards movement (Paul's Goat Hoof, Red Whip, Hopoo Feather, etc.). A portion of these items are placed along the slower paths below the Ziprails so players have some leniency with the platforming. However, there are still items and Rusted Keys along the Ziprails, so players are still incentivised to take the faster route.
+
+Another similarity with the other Mortality trials is the method of how the Rusted Keys are placed. All Mortality trials have three Rusted Keys along the track and three Rusted Lockboxes at the end. When placing the Rusted Keys for each track, I did not want to create a "meta" route to collect each key. Instead, I made about 10+ permutations
 
 #### Trial Systems
 
