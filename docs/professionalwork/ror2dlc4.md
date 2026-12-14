@@ -94,7 +94,7 @@ Despite this system being designed for the jigsaw cubes, it could be applied to 
 |![Trial Conduit Pillar](/img/Trial_Conduit_Pillar.gif)|
 |-|
 
-With the introduction of these hazards, there came a unique problem: how do we allow players to stall in the middle of a Ziprail sequence? Creating a long string of Ziprail jumps ending with a jigsaw cube is impractical because sometimes the cube rotation will be unaligned with when players initially entered the Ziprail.
+With the introduction of these hazards, there came a unique problem: how do we allow players to stall in the middle of a Ziprail sequence? Creating a long string of Ziprail jumps ending with a jigsaw cube can result in bad level flow. Sometimes the jigsaw cube will be unaligned with the timing of players entering the initial Ziprail.
 
 |![Trial Conduit Scenario](/img/Trial_Conduit_Scenario1.png)|![Trial Conduit Scenario Explaination](/img/Trial_Conduit_Scenario2.png)|
 |-|-|
@@ -115,6 +115,10 @@ Another similarity with the other Mortality trials is the method of how the Rust
 The intent is to create a binary decision making system based on what the player knows and sees.
 |![Trial Conduit Key 1](/img/Trial_Conduit_Key1.png)|![Trial Conduit Key 2](/img/Trial_Conduit_Key2.png)|
 |-|-|
+
+#### Trial of the Lesser Echoes
+
+
 
 #### Trial Systems
 
