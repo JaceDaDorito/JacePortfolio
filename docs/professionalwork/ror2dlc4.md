@@ -72,22 +72,49 @@ This is the only trial in the expansion that omits the Rusted Lockboxes. Instead
 
 #### Trial of the Conduit
 
-Trial of the Conduit is a Winnowing of Mortality trial where players are tasked with getting to the end of an obstacle course. Players will need to master their usage of the Ziprails crossing across the course to reach the goal.
+Trial of the Conduit is a Winnowing of Mortality trial where players are tasked with getting to the end of an obstacle course. Players will need to master their usage of Ziprails to reach the goal. 
 
-When blocking out this course, it was important that the Ziprails had a clear direction they were pointing in. This meant ensuring three things:
+|![Trial Conduit ](/img/TrialLevel_Conduit.gif)|
+|-|
 
-1. If there is a fork along a Ziprail, optional paths should run parallel to each other. This is so there aren't any unexpected sharp turns players have to make when hopping from one rail to another. This is also to establish a clear branching visual that players can parse.
+The Ziprails are pathways that players can interact with that turns them into a ball of energy and transmits them along a static direction. It is important that all the Ziprails in this trial are readible and don't require sudden camera movements. This meant ensuring that Ziprails branched clearly and didn't snap in unexpected directions. In the screenshot below, the paths branch by running each Ziprail parallel to each other. Each Ziprail will then branch off creating a readible path the player can take.
 
 |![Trial Conduit 1](/img/Trial_ConduitRail1.png)|
 |-|
 
-2. If Ziprails crossed over each other, there should be a reasonable height difference or obstruction between them. This is mostly to keep visual clarity, the path in front of players should be front and center.
+I wanted to take advantage of a unique property of the Ziprails that doesn't get used in DLC3: if the rider collides with a wall they get knocked out of the Ziprail. I wanted a hazard that would periodically block Ziprails so players need to either time their traversal or use character kits to get around it. I also wanted this hazard to have snappy time windows that allow players to pass. This design idea is what inspired me to program the rotating jigsaw cubes scattered around the course.
 
-//continue here
+|![Trial Conduit Cubes](/img/Trial_Conduit_Cubes.gif)|
+|-|
+
+Each cube can rotate independently from each other while also having different timings and rotations. This allowed me to define unique rotation sequences for each cube. Despite the system allowing for a diverse set of actions for each cube, I made sure to keep the timings of certain cubes aligned to keep the race consistent. To telegraph the direction and timing of each rotation, I made each cube rattle before rotating. This was loosley inspired by the Thwomps and  Bomps in Super Mario Galaxy.
+
+Despite this system being designed for the jigsaw cubes, it could be applied to any level object like this hollow pillar.
+
+|![Trial Conduit Pillar](/img/Trial_Conduit_Pillar.gif)|
+|-|
+
+With the introduction of these hazards, there came a unique problem: how do we allow players to stall in the middle of a Ziprail sequence? Creating a long string of Ziprail jumps ending with a jigsaw cube is impractical because sometimes the cube rotation will be unaligned with when players initially entered the Ziprail.
+
+|![Trial Conduit Scenario](/img/Trial_Conduit_Scenario1.png)|![Trial Conduit Scenario Explaination](/img/Trial_Conduit_Scenario2.png)|
+|-|-|
+
+I did break up some of the Ziprail paths with occassional platforms, but I wanted some paths to feel like a commitment to a long sequence of Ziprail platforming. As an experiment, I set a Ziprail to have a speed of 0 to see what would happen. The result was a Ziprail that locked the rider but still allowed them to jump out in any direction. That was when the horizontal bars were born.
+
+|![Trial Conduit Horizontal Bar](/img/Trial_Conduit_Horizontal_Bars.gif)|
+|-|
 
 Like the other Mortality trials, most of the items are catered towards movement (Paul's Goat Hoof, Red Whip, Hopoo Feather, etc.). A portion of these items are placed along the slower paths below the Ziprails so players have some leniency with the platforming. However, there are still items and Rusted Keys along the Ziprails, so players are still incentivised to take the faster route.
 
-Another similarity with the other Mortality trials is the method of how the Rusted Keys are placed. All Mortality trials have three Rusted Keys along the track and three Rusted Lockboxes at the end. When placing the Rusted Keys for each track, I did not want to create a "meta" route to collect each key. Instead, I made about 10+ permutations
+Another similarity with the other Mortality trials is the method of how the Rusted Keys are placed. All Mortality trials have three Rusted Keys along the track and three Rusted Lockboxes at the end. When placing the Rusted Keys for each track, I did not want to create a "meta" route to collect each key. I also wanted it to be possible to collect all three keys without backtracking or getting lucky. Instead, I made over 10 permutations of key placements for each race. Each key is either:
+
+1. In line of sight from the beginning of the race or the previous key.
+2. In a set position that can be determined based on the absence of a key.
+3. In spots along a path that can be checked efficiently.
+
+The intent is to create a binary decision making system based on what the player knows and sees.
+|![Trial Conduit Key 1](/img/Trial_Conduit_Key1.png)|![Trial Conduit Key 2](/img/Trial_Conduit_Key2.png)|
+|-|-|
 
 #### Trial Systems
 
