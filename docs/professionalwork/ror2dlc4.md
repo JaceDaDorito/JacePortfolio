@@ -94,7 +94,7 @@ Despite this system being designed for the jigsaw cubes, it could be applied to 
 |![Trial Conduit Pillar](/img/Trial_Conduit_Pillar.gif)|
 |-|
 
-With the introduction of these hazards, there came a unique problem: how do we allow players to stall in the middle of a Ziprail sequence? Creating a long string of Ziprail jumps ending with a jigsaw cube can result in bad level flow. Sometimes the jigsaw cube will be unaligned with the timing of players entering the initial Ziprail.
+With the introduction of these hazards, there came a unique problem: how do we allow players to stall in the middle of a Ziprail sequence? Creating a long string of Ziprail jumps ending with a jigsaw cube can result in disjointed level flow. Depending on when a player enters the initial Ziprail, the cube can be in an unfavorable rotation state by the time said player reaches it. There needs to be breathing room before the jigsaw cube to give players a chance to clearly time their jumps.
 
 |![Trial Conduit Scenario](/img/Trial_Conduit_Scenario1.png)|![Trial Conduit Scenario Explaination](/img/Trial_Conduit_Scenario2.png)|
 |-|-|
@@ -102,6 +102,11 @@ With the introduction of these hazards, there came a unique problem: how do we a
 I did break up some of the Ziprail paths with occassional platforms, but I wanted some paths to feel like a commitment to a long sequence of Ziprail platforming. As an experiment, I set a Ziprail to have a speed of 0 to see what would happen. The result was a Ziprail that locked the rider but still allowed them to jump out in any direction. That was when the horizontal bars were born.
 
 |![Trial Conduit Horizontal Bar](/img/Trial_Conduit_Horizontal_Bars.gif)|
+|-|
+
+The horizontal bars opened up a lot of level design opportunities because it allowed players to stall while also not giving solid ground. This is significant because a player falling off the course will not result in them respawning on the horizontal bar. It also allows players to see and jump directly below them.
+
+|![Trial Conduit Rail 2](/img/Trial_ConduitRail2.gif)|
 |-|
 
 Like the other Mortality trials, most of the items are catered towards movement (Paul's Goat Hoof, Red Whip, Hopoo Feather, etc.). A portion of these items are placed along the slower paths below the Ziprails so players have some leniency with the platforming. However, there are still items and Rusted Keys along the Ziprails, so players are still incentivised to take the faster route.
@@ -118,7 +123,9 @@ The intent is to create a binary decision making system based on what the player
 
 #### Trial of the Lesser Echoes
 
+Trial of the Lesser Echoes is a Winnowing of Survival where players are tasked with killing a horde of Umbral Commandos. Since the goal is a straightforward combat encounter, the trial gives damage items like Ukeleles and AtG Missiles to kill enemies quickly. The trial also gives Wax Quails and Chronobaubles to deal with a specific type of Umbral Commando that spawns in this trial.
 
+The main challenge when designing this trial is creating an engaging pool of enemies with just Commandos.  There are five different types of Commandos that spawn in this trial, each with their own behaviors, items, and skill loadouts.
 
 #### Trial Systems
 
