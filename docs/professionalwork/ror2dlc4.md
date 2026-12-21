@@ -127,6 +127,21 @@ Trial of the Lesser Echoes is a Winnowing of Survival where players are tasked w
 
 The main challenge when designing this trial is creating an engaging pool of enemies with just Commandos.  There are five different types of Commandos that spawn in this trial, each with their own behaviors, items, and skill loadouts.
 
+##### "Lesser" Umbral Commando
+
+|![Lesser Commando](/img/Umbras_Lesser.png)|
+|-|
+
+The Lesser Umbras are the trial's "fodder" enemy type. They are a means to trigger item effects and rack fast kill counts. They have no items and have no secondary ability, making them easier to approach. They will also try to remain in an ideal range against a targeted player and will roll away if they come too close.
+
+##### "Hornet" Umbral Commando
+
+##### "Monarch" Umbral Commando
+
+##### "Silly" Umbral Commando
+
+##### "Summoner" Umbral Commando
+
 #### Trial Systems
 
 The trials were a fairly unique addition to the game. They posed a lot of questions on how they would interface with already existing systems:
