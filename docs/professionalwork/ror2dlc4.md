@@ -169,7 +169,7 @@ The Summoners are a tankier Umbra that focuses more on supporting other Umbras. 
 
 The last trial I primarily designed was Trial of the Abyss, another trial in Winnowing of Survival. This trial mainly focuses on the Ritual Helmet item given to players at the start of the trial. This item allows users to run into enemies and send them flying in the direction of impact. The goal of this trial is to kill enemies by knocking them off the map.
 
-The environment and lighting of the map is a lot darker in this trial compared to the other trials under Winnowing of Survival. The central theme of this trial is to "feed the fog" that is encased around the map. The fog is not just flavor, it shows the bounds of the map where enemies are killed. It creates a diagetic "soccer goal" that players can immediately understand. It also creates a visible cutoff with any geometry that stretches into the fog, making the boundaries a lot more obvious near the top most parts of the map.
+The environment and lighting of the map is a lot darker in this trial compared to the other trials under Winnowing of Survival. The central theme of this trial is to "feed the fog" that is encasing map. The fog is not just flavor, it shows the bounds of the map where enemies are killed. It creates a diagetic "soccer goal" that players can immediately understand. It also creates a visible cutoff with any geometry that stretches into the fog, making the boundaries a lot more obvious near the top most parts of the map.
 
 |![Trial Abyss Fog](/img/Trial_Abyss_Fog.png)|
 |-|
