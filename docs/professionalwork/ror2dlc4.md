@@ -146,17 +146,44 @@ The Hornet is an aggressive variant of an Umbral Commando that will find opportu
 |![Monarch Commando](/img/Umbras_Monarch.png)|
 |-|
 
-The Monarch is the trial's flying enemy type that will rain grenades from above to slow down targets.
+The Monarch is the trial's flying enemy type that will rain grenades from above. They make use of their Milky Chrysalis to stay in the air and are the only Umbra to use aerial pathfinding. These enemies are designed to diversify the playing field of the enemy composition, diverting player attention to the sky. They also come equipped with a Chronobauble to apply a slowing debuff whenever a player is hit. They can quickly cause chaos due to the debuff, making them a priority target.
 
 ##### "Silly" Umbral Commando
 
 |![Silly Commando](/img/Umbras_Silly.png)|
 |-|
 
+The Silly Umbras are designed to scare players. The Fuel Array that they are equipped with is primed to explode once they have half of their health remaining. These enemies are nothing notable before the Fuel Array is primed, only shooting shotgun bursts occassionally. However, once the Umbra is half health, they become the most aggressive target in the Trial; they do nothing but aggressively run down the nearest player in order to take the target down with them. The Umbra is also equipped with Energy Drinks and Rose Bucklers, making them faster and more defensive while sprinting. These enemies are especially dangerous paired with the Monarchs since players can be slowed down as the Silly Umbra is exploding. This Umbra is the reason why the trial provides Chronobaubles and Wax Quails: to allow players to outrun them. The Umbra is also cursed with a Hex of Acceleration, making it difficult for them to take sharp turns. The explosion from the Fuel Array can also be beneficial to players because it also kills any surrounding Umbras.
+
+|![Silly](/img/Trial_Umbra_Explode.gif)|
+|-|
+
 ##### "Summoner" Umbral Commando
 
-|![Silly Commando](/img/Umbras_Summoner.png)|
+|![Summoner Commando](/img/Umbras_Summoner.png)|
 |-|
+
+The Summoners are a tankier Umbra that focuses more on supporting other Umbras. They spawn with Mercurial Rachis: an item that spawns zones that gives a damage buff to all targets within them. The player can take advantage of these zones to deal more damage, but it is hard to stay in a small space against a horde of enemies that have hitscan attacks. The Umbra also has no skills that they can use. The Umbra's only means of direct damage is running into players with their Volcanic Egg equipment.
+
+#### Trial of the Abyss
+
+The last trial I primarily designed was Trial of the Abyss, another trial in Winnowing of Survival. This trial mainly focuses on the Ritual Helmet item given to players at the start of the trial. This item allows users to run into enemies and send them flying in the direction of impact. The goal of this trial is to kill enemies by knocking them off the map.
+
+The environment and lighting of the map is a lot darker in this trial compared to the other trials under Winnowing of Survival. The central theme of this trial is to "feed the fog" that is encased around the map. The fog is not just flavor, it shows the bounds of the map where enemies are killed. It creates a diagetic "soccer goal" that players can immediately understand. It also creates a visible cutoff with any geometry that stretches into the fog, making the boundaries a lot more obvious near the top most parts of the map.
+
+|![Trial Abyss Fog](/img/Trial_Abyss_Fog.png)|
+|-|
+
+To enforce the visual thematics of the trial, I made a large blast effect play whenever an enemy is successfully killed out of bounds. This is especially helpful when an enemy is killed below the map, players can see a ray of light indicating a successful kill.
+
+|![Trial Abyss Kill](/img/Trial_Abyss.gif)|
+|-|
+
+To aid in racking more kills quickly, the trial also introduces these green flame pillars that are scattered around the playing field. These pillars are jump pads that launch a target directly upward into the blast zone roof. These pillars opened more opportunities to score more kills by not requiring players to carry enemies to the edge of the map. These pillars are also intentionally placed on common player routes, over chasms, and in cramped spaces. The intention is to allow for some kills to occur accidently, not only improving player feel but also teaching players how they work and how they can be beneficial.
+
+|![Trial Abyss Pillar](/img/Trial_Abyss_Pillar.gif)|
+|-|
+
 
 #### Trial Systems
 
@@ -193,17 +220,24 @@ The trial clean up routine is lot more straight forward. The sequence is mostly 
 |![Trial End Sequence](/img/Trial_EndSequence.gif)|
 |-|
 
-I also designed and polished the intermission zone at the end of a trial. I made the skybox, visual effects, portals, level blockout, and general composition of the area. Additionally, I decided to make use of the stained glass textures featured in the expansion's promotional material.
-
-|![Trial Completion Tower](/img/TrialLevel_End_Area.gif)|
-|-|
-
 The last bit of visual conveyance I made was the Reckoning Timer. The Reckoning Timer is a HUD element that denotes the amount of time left before players fail the trial. When players aren't in an active trial, the remaining time left is present on the trial entry portal.
 
 |![Trial_Objective_timer](/img/Trial_Objective_Timer.gif)|![Trial Portal](/img/Trial_Objective_Portal.gif)|
 |-|-|
 
-I was also responsible for balance changes, visual elements, and bug fixes for all the trials- including the ones I didn't design directly. 
+I was also responsible for balance changes and bug fixes for all the trials- including the ones I didn't design directly. 
+
+#### Trial Completion Tower
+
+I designed and polished the intermission zone that players get teleported to at the end of a trial. I made the skybox, visual effects, portals, level blockout, and general composition of the area. Additionally, I decided to make use of the stained glass textures featured in the expansion's promotional material.
+
+|![Trial Completion Tower](/img/TrialLevel_End_Area.gif)|
+|-|
+
+I intentionally designed the intermission area to silently urge players to enter another trial. The gong used to enter another trial is closer to the central platform, making it one of the first objects players can interact with in their immediate vicinity. The exit portal is along a longer, disjointed road. The intent is to make the gong the object players are most likely going to interact with first.
+
+|![Trial End Overhead](/img/Trial_End_Overhead.png)|
+|-|
 
 ## Miscellaneous Work
 
@@ -218,7 +252,7 @@ To start off, I made the arena prototype for Echo of Providence labelled as ``te
 |![Test Arena Provi](/img/TestArena_Provi.gif)|
 |-|
 
-After making the prototype, I started work on the level known as Terminal Lucidity (``ultima`` internally). I put together a lot of the art aspects of the level like the water plane and its orange veins. I also came up with the level's english subtitle being "The Last Breath".
+After making the prototype, I started work on the level known as Terminal Lucidity (``ultima`` internally). I put together a lot of the art aspects of the level like the water plane and its orange veins. I also came up with the level's english subtitle: "The Last Breath".
 
 I also made the skybox.
 
@@ -230,4 +264,8 @@ I also wanted Providence to be looking at the moon, so with some help, I pitched
 |![Ultima Providence Cutscene](/img/Ultima_Providence_Cutscene.gif)|
 |-|
 
-This was the crown of what I did for this fight and I am happy that it resonated with so many people.
+These art contributions were the crowns of what I did for this fight and I am happy that they resonated with so many people.
+
+## Closing Remarks
+
+Once again, I am forever grateful to work alongside Dream Toaster on another Risk of Rain project. I feel I had a lot more of an important role on this one compared to Alloyed Collective, it was definitely intimidating to be given a big feature like the trials. It was a lot of hard work from everyone on the team and I hope I am able to work with them again!
