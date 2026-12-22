@@ -136,11 +136,27 @@ The Lesser Umbras are the trial's "fodder" enemy type. They are a means to trigg
 
 ##### "Hornet" Umbral Commando
 
+|![Hornet Commando](/img/Umbras_Hornet.png)|
+|-|
+
+The Hornet is an aggressive variant of an Umbral Commando that will find opportunities to get close and firing a shotgun blast. They will either fire their shotgun after sliding or after getting close enough to the target. Once the Hornet reaches low health, they will retreat and attempt to heal. However, their Gnarled Woodsprite reveals their position whilst invisible.
+
 ##### "Monarch" Umbral Commando
+
+|![Monarch Commando](/img/Umbras_Monarch.png)|
+|-|
+
+The Monarch is the trial's flying enemy type that will rain grenades from above to slow down targets.
 
 ##### "Silly" Umbral Commando
 
+|![Silly Commando](/img/Umbras_Silly.png)|
+|-|
+
 ##### "Summoner" Umbral Commando
+
+|![Silly Commando](/img/Umbras_Summoner.png)|
+|-|
 
 #### Trial Systems
 
