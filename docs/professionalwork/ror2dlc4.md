@@ -139,7 +139,7 @@ The Lesser Umbras are the trial's "fodder" enemy type. They are a means to trigg
 |![Hornet Commando](/img/Umbras_Hornet.png)|
 |-|
 
-The Hornet is an aggressive variant of an Umbral Commando that will find opportunities to get close and firing a shotgun blast. They will either fire their shotgun after sliding or after getting close enough to the target. Once the Hornet reaches low health, they will retreat and attempt to heal. However, their Gnarled Woodsprite reveals their position whilst invisible.
+The Hornet is an aggressive variant of an Umbral Commando that will find opportunities to get close and fire a shotgun blast. They will either fire their shotgun after sliding or after getting close enough to the target. Once the Hornet reaches low health, they will retreat and attempt to heal. However, their Gnarled Woodsprite reveals their position whilst invisible.
 
 ##### "Monarch" Umbral Commando
 
