@@ -268,4 +268,4 @@ These art contributions were the crowns of what I did for this fight and I am ha
 
 ## Closing Remarks
 
-Once again, I am forever grateful to work alongside Dream Toaster on another Risk of Rain project. I feel I had a lot more of an important role on this one compared to Alloyed Collective, it was definitely intimidating to be given a big feature like the trials. It was a lot of hard work from everyone on the team and I hope I am able to work with them again!
+Once again, I am forever grateful to work alongside Dream Toaster on another Risk of Rain project. I feel I had a lot more of an essential role on this one compared to Alloyed Collective, it was definitely intimidating to be given a big feature like the trials. It was a lot of hard work from everyone on the team and I hope I am able to work with them again!
