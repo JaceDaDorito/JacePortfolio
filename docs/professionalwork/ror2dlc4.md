@@ -125,7 +125,7 @@ The intent is to create a binary decision making system based on what the player
 
 Trial of the Lesser Echoes is a Winnowing of Survival where players are tasked with killing a horde of Umbral Commandos. Since the goal is a straightforward combat encounter, the trial gives damage items like Ukeleles and AtG Missiles to kill enemies quickly. The trial also gives Wax Quails and Chronobaubles to deal with a specific type of Umbral Commando that spawns in this trial.
 
-The main challenge when designing this trial is creating an engaging pool of enemies with just Commandos.  There are five different types of Commandos that spawn in this trial, each with their own behaviors, items, and skill loadouts.
+The main challenge when designing this trial is creating an engaging pool of enemies with just Commandos. There are five different types of Commandos that spawn in this trial, each with their own behaviors, items, and skill loadouts. A lot of the tech to make the different loadouts was reused from the already existing Twisted Scavengers in A Moment Whole.
 
 ##### "Lesser" Umbral Commando
 
