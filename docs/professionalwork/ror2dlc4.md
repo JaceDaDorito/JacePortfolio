@@ -77,7 +77,7 @@ Trial of the Conduit is a Winnowing of Mortality trial where players are tasked 
 |![Trial Conduit ](/img/TrialLevel_Conduit.gif)|
 |-|
 
-The Ziprails are pathways that players can interact with that turns them into a ball of energy and transmits them along a static direction. It is important that all the Ziprails in this trial are readible and don't require sudden camera movements. This meant ensuring that Ziprails branched clearly and didn't snap in unexpected directions. In the screenshot below, the paths branch by running each Ziprail parallel to each other. Each Ziprail will then branch off creating a readible path the player can take.
+The Ziprails are pathways that players can interact with that turns them into a ball of energy and transmits them along a static direction. It is important that all the Ziprails in this trial are readable and don't require sudden camera movements. This meant ensuring that Ziprails branched clearly and didn't snap in unexpected directions. In the screenshot below, the paths branch by running each Ziprail parallel to each other. Each Ziprail will then branch off creating a readable path the player can take.
 
 |![Trial Conduit 1](/img/Trial_ConduitRail1.png)|
 |-|
